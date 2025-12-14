@@ -40,11 +40,11 @@ All original code and documentation are protected under international copyright 
 ## Attribution Requirement
 If you use this software or any substantial portion thereof, please include the following attribution:
 
-"Portions of this software utilize the Script Analyzer and Documentation System originally developed by BigDan7 in 2025."
+"Portions of this software utilize the Script Analyzer and Documentation System originally developed by Daniil Gololobov in 2025."
 
 ## Contact Information
 For questions regarding usage, licensing, or intellectual property matters:
-- Email: BigDan7@gmail.com
+- Email: danikgol@gmail.com
 
 ## Version Information
 - Project Version: 1.0.0
